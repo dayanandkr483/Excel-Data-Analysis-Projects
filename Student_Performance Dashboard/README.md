@@ -83,3 +83,6 @@ Improved practical understanding of academic data analysis, Excel formulas, Pivo
 
 ## 👨‍💻 Author
 Dayanand Kumar
+## Dashboard Preview
+
+![Student _Performance Dashboard](DASHBOARD.png)
