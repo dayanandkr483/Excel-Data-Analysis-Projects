@@ -37,3 +37,6 @@ Improved practical understanding of Excel-based business analysis, dashboard cre
 
 ## 👨‍💻 Author
 Dayanand Kumar
+## Dashboard Preview
+
+![E-Commerce Dashboard](DASHBOARD.png)
