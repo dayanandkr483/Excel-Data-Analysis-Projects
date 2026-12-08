@@ -38,3 +38,6 @@ Developed practical skills in financial data analysis, Excel calculations, and d
 
 ## 👨‍💻 Author
 Dayanand Kumar
+## Dashboard Preview
+
+![Financial Dashboard](DASHBOARD.png)
