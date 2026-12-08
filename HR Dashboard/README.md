@@ -38,3 +38,6 @@ Improved understanding of workforce analytics, employee data analysis, and inter
 
 ## 👨‍💻 Author
 Dayanand Kumar
+## Dashboard Preview
+
+![HR Dashboard](DASHBOARD.png)
