@@ -38,3 +38,6 @@ Developed practical skills in sales analysis, business reporting, and Excel dash
 
 ## 👨‍💻 Author
 Dayanand Kumar
+## Dashboard Preview
+
+![Sales Analysis Dashboard](DASHBOARD.png)
